@@ -7,7 +7,9 @@ APP = os.path.join(HERE, "app")
 CACHE = os.path.join(HERE, "cache", "sprites")
 SPRITES = [
     "idle.png", "grin.png", "glitch.png", "dangle.png", "arrive.png",
-    "walk.png", "perch.png", "laydown.png", "laydown_sleep.png",
+    "walk.png", "perch.png", "laydown.png", "laydown_flipped.png",
+    "laydown_sleep.png", "laydown_sleep_flipped.png",
+    "laydown_leave.png", "laydown_leave_flipped.png",
 ]
 RAW = "https://raw.githubusercontent.com/lachydotmcg/capri-desktop/v0.8.0/assets/sprites/"
 
