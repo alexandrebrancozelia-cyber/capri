@@ -13,7 +13,7 @@ Uso pessoal entre amigos. Não vende e não cobra acesso. O texto da licença es
 - Opção de ouvir música, desligada até alguém clicar nela.
 - Modo jogo: a janela fica translúcida, no estilo de uma chamada, e ela comenta o jogo que estiver na frente. Um botão volta à janela normal. Isso não muda o plano de energia do Windows.
 - Spotify na linha Música, ponte para o Grok quando o pedido é um trabalho no PC, carinho na cabeça, cursor da overlay e até quatro clones.
-- Animações 2D do [lachydotmcg/capri-desktop](https://github.com/lachydotmcg/capri-desktop) v0.8.0. O `install.ps1` baixa essas folhas na hora. Os créditos estão em `CREDITOS.md`.
+- Animações 2D do [lachydotmcg/capri-desktop](https://github.com/lachydotmcg/capri-desktop) v0.8.0. As folhas estão em `cache/sprites`. O `pack.py` baixa uma folha só se ela faltar. Os créditos estão em `CREDITOS.md`.
 - A voz fica desligada. O modelo Kokoro não vem neste repositório. Veja `VOZ-RASCUNHO.md`.
 - Memória no Obsidian. O cofre que já existe fica na conta da Microsoft ligada ao OneDrive deste notebook, e aparece nos PCs em que essa mesma conta está conectada. Em qualquer outro PC a Capri cria um cofre novo e vazio, só naquele computador. As notas não vão para este repositório. Com a janela aumentada, o grafo aparece no espaço vazio à esquerda da visão dela.
 
